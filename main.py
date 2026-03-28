@@ -35,7 +35,7 @@ plt.title("Frequency Spectrum")
 plt.savefig("frequency.png")
 plt.show()
 
-# STEP 6: STFT (IMPORTANT)
+# STEP 6: STFT
 f, t, Zxx = stft(signal, nperseg=64)
 spectrogram = np.abs(Zxx)
 
